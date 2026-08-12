@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<!-- saved from url=(0136)file:///C:/Users/Lenovo/OneDrive%20-%20Hwaidak%20Investments/2026/Monthly%20Bank%20Position/Month_2026-08/06Aug/Macro_Pulse_Monitor.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MACRO PULSE — Egypt &amp; Global Markets Monitor</title>
+<style>
+:root{--bg:#0e1726;--panel:#16213a;--panel2:#1c2947;--ink:#e8edf7;--mut:#8fa1c0;--acc:#39c6a5;--warn:#e8b339;--bad:#e35d6a;--line:#25355c}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:'Segoe UI',Arial,sans-serif;padding:24px;max-width:1200px;margin:0 auto}
+.mast{border-bottom:3px solid var(--acc);padding-bottom:14px;margin-bottom:20px;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:8px}
+h1{font-size:26px;letter-spacing:2px}
+h1 span{color:var(--acc)}
+.tag{color:var(--mut);font-size:12px;letter-spacing:1px}
+.stamp{text-align:right;color:var(--mut);font-size:12px}
+.stamp b{color:var(--ink);font-size:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:18px}
+.kpi{background:linear-gradient(160deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.kpi .lbl{color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:1px}
+.kpi .val{font-size:23px;font-weight:700;margin-top:5px}
+.kpi .sub{font-size:12px;margin-top:4px;color:var(--mut)}
+.up{color:var(--bad)} .dn{color:var(--acc)} .fl{color:var(--warn)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px}
+.card h2{font-size:13px;color:var(--acc);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:10px}
+.advice{border-left:4px solid var(--warn);background:rgba(232,179,57,.07);padding:12px 16px;border-radius:0 10px 10px 0;font-size:13.5px;line-height:1.65}
+.advice b{color:var(--warn)}
+.advice ul{margin:8px 0 0 18px}
+ul.news{list-style:none}
+ul.news li{padding:7px 0;border-bottom:1px solid rgba(37,53,92,.5);font-size:13px;line-height:1.45}
+ul.news li:last-child{border-bottom:none}
+ul.news a{color:var(--ink);text-decoration:none}
+ul.news a:hover{color:var(--acc)}
+ul.news .src{color:var(--mut);font-size:11px}
+.tv{height:220px}
+.err{color:var(--mut);font-size:12px;font-style:italic}
+footer{color:var(--mut);font-size:11px;margin-top:14px;line-height:1.6;border-top:1px solid var(--line);padding-top:10px}
+a{color:var(--acc)}
+.refresh{background:var(--acc);color:#08331f;border:none;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer;font-size:12px}
+</style>
+</head>
+<body>
+<div class="mast">
+  <div>
+    <h1>MACRO <span>PULSE</span></h1>
+    <div class="tag">EGYPT &amp; GLOBAL MARKETS MONITOR · EGP · OIL · GOLD · EGX · TOURISM — LIVE EDITION</div>
+  </div>
+  <div class="stamp">Data as of<br><b id="stamp">8/12/2026, 2:57:32 AM</b><br><button class="refresh" onclick="location.reload()">↻ Refresh now</button></div>
+</div>
+
+<div class="kpis" id="kpis">
+  <div class="kpi"><div class="lbl">USD / EGP</div><div class="val" id="usdegp">50.23</div><div class="sub" id="usdegp_d">30d: <span class="up">+0.87%</span> (was 49.80)</div></div>
+  <div class="kpi"><div class="lbl">EUR / EGP</div><div class="val" id="euregp">57.97</div><div class="sub" id="euregp_d">30d: <span class="up">+2.15%</span> (was 56.76)</div></div>
+  <div class="kpi"><div class="lbl">GOLD (USD/oz)</div><div class="val" id="gold">4,425.10</div><div class="sub" id="gold_d">30d: <span class="dn">+9.00%</span> (was 4,059.71)</div></div>
+  <div class="kpi"><div class="lbl">EUR / USD</div><div class="val" id="eurusd">1.1541</div><div class="sub" id="eurusd_d">30d: <span class="dn">+1.27%</span> (was 1.14)</div></div>
+</div>
+
+<div class="card">
+  <h2>Macroeconomic Brief — Middle East &amp; Egypt (fresh on every open)</h2>
+  <div id="briefLine" style="font-size:13.5px;line-height:1.6;margin-bottom:10px;color:var(--mut)">Auto-brief: USD/EGP at <b>50.23</b> (+0.87% / 30d), gold $4,425.10, next rate event <b>CBE on Thu Aug 20 2026</b>. Regional risk headlines below feed the geopolitical section of the weekly report.</div>
+  <ul class="news" id="newsME"><li class="err">Feed blocked by browser — <a href="https://news.google.com/search?q=Middle%20East%20economy%20geopolitics%20Gulf%20OR%20Suez%20OR%20%22Red%20Sea%22" target="_blank">open headlines in Google News →</a></li></ul>
+</div>
+
+<div class="card">
+  <h2>Policy Rates, Expectations &amp; Central Bank Calendar — CBE · Fed · ECB</h2>
+  <table>
+    <tbody><tr><th style="text-align:left">Central Bank</th><th>Current Rate</th><th style="text-align:left">Expectation / Consensus</th></tr>
+    <tr><td><b style="color:#39c6a5">CBE</b> (Egypt)</td><td><b>19.00%</b> dep · 19.50% main · 20.00% lend</td>
+        <td style="text-align:left">On hold 3 straight meetings on inflation &amp; regional risk; room to resume cuts in 2026 if disinflation resumes (Capital Economics). Next test: Aug 20.</td></tr>
+    <tr><td><b style="color:#e8b339">Fed</b> (US)</td><td><b>3.50–3.75%</b> target</td>
+        <td style="text-align:left">Data-dependent; market pricing via <a href="https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html" target="_blank">CME FedWatch</a>. SEP dot plot due Sep 16.</td></tr>
+    <tr><td><b style="color:#3b78d8">ECB</b> (EUR)</td><td><b>2.25%</b> deposit</td>
+        <td style="text-align:left">At/near terminal; steady policy expected through Q3, projections refresh Sep 10.</td></tr>
+    <tr><td>SOFR (USD o/n)</td><td><b id="sofr">3.64%</b></td><td style="text-align:left"><span id="sofr_d">as of 2026-08-11 (live)</span> · <a href="https://www.newyorkfed.org/markets/reference-rates/sofr" target="_blank">NY Fed</a></td></tr>
+    <tr><td>Euribor 3M (EUR)</td><td><b>2.474%</b></td><td style="text-align:left">as of 07-Aug-2026 · <a href="https://www.euribor-rates.eu/en/current-euribor-rates/2/euribor-rate-3-months/" target="_blank">euribor-rates.eu</a></td></tr>
+  </tbody></table>
+  <table style="margin-top:12px">
+    <tbody><tr><th style="text-align:left">Commodity</th><th>Current</th><th style="text-align:left">Forecast / Consensus</th></tr>
+    <tr><td>Gold (USD/oz)</td><td><b id="goldRow">$4,425.10 (live)</b></td>
+        <td style="text-align:left">YE-2026 bank consensus ~$4,900–6,000 (GS $4.9k · UBS $5.5k · MS $5.2k · JPM ~$6k).</td></tr>
+    <tr><td>Brent (USD/bbl)</td><td><b id="brent">see chart</b></td>
+        <td style="text-align:left">EIA STEO full-year 2026 forecast <b>$82/bbl</b> (revised down 14% in July after Strait of Hormuz reopening).</td></tr>
+  </tbody></table>
+  <div style="margin-top:16px;border-top:1px solid var(--line);padding-top:12px"><div style="font-size:12px;color:var(--acc);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px">Upcoming Meetings</div><div id="calNext" style="font-size:14px;margin-bottom:10px">Next: <b style="color:#39c6a5">CBE</b> — MPC — rate decision on <b>Thu Aug 20 2026</b> · <span class="fl" style="font-weight:700">in 8 days</span></div>
+  <div id="tCal"><table><tbody><tr><th>Date</th><th style="text-align:left">Bank</th><th style="text-align:left">Event</th><th>Countdown</th></tr><tr style="background:rgba(57,198,165,.07)"><td style="text-align:left">Thu Aug 20 2026</td><td style="text-align:left"><b style="color:#39c6a5">CBE</b></td><td style="text-align:left">MPC — rate decision</td><td>8d</td></tr><tr><td style="text-align:left">Thu Sep 10 2026</td><td style="text-align:left"><b style="color:#3b78d8">ECB</b></td><td style="text-align:left">Governing Council — rate decision</td><td>29d</td></tr><tr><td style="text-align:left">Wed Sep 16 2026</td><td style="text-align:left"><b style="color:#e8b339">Fed</b></td><td style="text-align:left">FOMC (Sep 15–16) + SEP dot plot</td><td>35d</td></tr><tr><td style="text-align:left">Thu Oct 01 2026</td><td style="text-align:left"><b style="color:#39c6a5">CBE</b></td><td style="text-align:left">MPC (TBC — confirm on cbe.org.eg) <span class="flag cons">TBC</span></td><td>50d</td></tr><tr><td style="text-align:left">Wed Oct 28 2026</td><td style="text-align:left"><b style="color:#e8b339">Fed</b></td><td style="text-align:left">FOMC (Oct 27–28)</td><td>77d</td></tr><tr><td style="text-align:left">Thu Oct 29 2026</td><td style="text-align:left"><b style="color:#3b78d8">ECB</b></td><td style="text-align:left">Governing Council — rate decision</td><td>78d</td></tr><tr><td style="text-align:left">Thu Nov 26 2026</td><td style="text-align:left"><b style="color:#39c6a5">CBE</b></td><td style="text-align:left">MPC (TBC — confirm on cbe.org.eg) <span class="flag cons">TBC</span></td><td>106d</td></tr><tr><td style="text-align:left">Wed Dec 09 2026</td><td style="text-align:left"><b style="color:#e8b339">Fed</b></td><td style="text-align:left">FOMC (Dec 8–9) + SEP dot plot</td><td>119d</td></tr><tr><td style="text-align:left">Thu Dec 17 2026</td><td style="text-align:left"><b style="color:#3b78d8">ECB</b></td><td style="text-align:left">Governing Council — rate decision</td><td>127d</td></tr></tbody></table></div>
+  <div class="note">CBE Q4 dates are published by the central bank — always confirm on <a href="https://www.cbe.org.eg/en/monetary-policy/mpc-meetings-schedule" target="_blank">cbe.org.eg</a>. Fed: <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank">federalreserve.gov</a> · ECB: <a href="https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html" target="_blank">ecb.europa.eu</a></div></div>
+  <div class="note">Rates &amp; consensus text are editorial snapshots (last reviewed 11-Aug-2026) — verify before publication. SOFR &amp; Brent attempt a live refresh on open.</div>
+</div>
+
+<div class="card">
+  <h2>FX Protection Strategy — Auto-Advisory</h2>
+  <div class="advice" id="advice">EGP has <b>depreciated 0.87%</b> over the last 30 days (49.80 → 50.23 per USD). Defensive posture advised:<ul>
+    <li><b>REVENUE RETENTION:</b> Hold USD and EUR revenues where possible. Avoid conversion into EGP unless strictly required for immediate operational needs.</li>
+    <li><b>EGP DISBURSEMENT:</b> Prioritize urgent EGP commitments only — payroll, critical supplier payments (credit terms exhausted), statutory dues.</li>
+    <li><b>CAPEX DEFERRAL:</b> Defer non-urgent capital expenditure and discretionary spending.</li>
+    <li><b>HARD CURRENCY CAPEX:</b> Time USD/EUR purchases in coordination with market developments — avoid buying at peak volatility.</li>
+  </ul></div>
+</div>
+
+<div class="grid">
+  <div class="card"><h2>USD/EGP — Live Chart</h2><div class="tv" id="tv_egp"><div style="width: 100%; height: 220px;"><style>
+	.tradingview-widget-copyright {
+		font-size: 13px !important;
+		line-height: 32px !important;
+		text-align: center !important;
+		vertical-align: middle !important;
+		/* @mixin sf-pro-display-font; */
+		font-family: -apple-system, BlinkMacSystemFont, 'Trebuchet MS', Roboto, Ubuntu, sans-serif !important;
+		color: #B2B5BE !important;
+	}
+
+	.tradingview-widget-copyright .blue-text {
+		color: #2962FF !important;
+	}
+
+	.tradingview-widget-copyright a {
+		text-decoration: none !important;
+		color: #B2B5BE !important;
+	}
+
+	.tradingview-widget-copyright a:visited {
+		color: #B2B5BE !important;
+	}
+
+	.tradingview-widget-copyright a:hover .blue-text {
+		color: #1E53E5 !important;
+	}
+
+	.tradingview-widget-copyright a:active .blue-text {
+		color: #1848CC !important;
+	}
+
+	.tradingview-widget-copyright a:visited .blue-text {
+		color: #2962FF !important;
+	}
+	</style><iframe scrolling="no" allowtransparency="true" frameborder="0" src="./MACRO PULSE — Egypt &amp; Global Markets Monitor_files/saved_resource.html" title="mini symbol-overview TradingView widget" lang="en" style="user-select: none; box-sizing: border-box; display: block; height: 100%; width: 100%;"></iframe></div></div></div>
+  <div class="card"><h2>EGX 30 — Live Chart</h2><div class="tv" id="tv_egx"><div style="width: 100%; height: 220px;"><style>
+	.tradingview-widget-copyright {
+		font-size: 13px !important;
+		line-height: 32px !important;
+		text-align: center !important;
+		vertical-align: middle !important;
+		/* @mixin sf-pro-display-font; */
+		font-family: -apple-system, BlinkMacSystemFont, 'Trebuchet MS', Roboto, Ubuntu, sans-serif !important;
+		color: #B2B5BE !important;
+	}
+
+	.tradingview-widget-copyright .blue-text {
+		color: #2962FF !important;
+	}
+
+	.tradingview-widget-copyright a {
+		text-decoration: none !important;
+		color: #B2B5BE !important;
+	}
+
+	.tradingview-widget-copyright a:visited {
+		color: #B2B5BE !important;
+	}
+
+	.tradingview-widget-copyright a:hover .blue-text {
+		color: #1E53E5 !important;
+	}
+
+	.tradingview-widget-copyright a:active .blue-text {
+		color: #1848CC !important;
+	}
+
+	.tradingview-widget-copyright a:visited .blue-text {
+		color: #2962FF !important;
+	}
+	</style><iframe scrolling="no" allowtransparency="true" frameborder="0" src="./MACRO PULSE — Egypt &amp; Global Markets Monitor_files/saved_resource(1).html" title="mini symbol-overview TradingView widget" lang="en" style="user-select: none; box-sizing: border-box; display: block; height: 100%; width: 100%;"></iframe></div></div></div>
+</div>
+<div class="grid">
+  <div class="card"><h2>Brent Crude — Live Chart</h2><div class="tv" id="tv_oil"><div style="width: 100%; height: 220px;"><style>
+	.tradingview-widget-copyright {
+		font-size: 13px !important;
+		line-height: 32px !important;
+		text-align: center !important;
+		vertical-align: middle !important;
+		/* @mixin sf-pro-display-font; */
+		font-family: -apple-system, BlinkMacSystemFont, 'Trebuchet MS', Roboto, Ubuntu, sans-serif !important;
+		color: #B2B5BE !important;
+	}
+
+	.tradingview-widget-copyright .blue-text {
+		color: #2962FF !important;
+	}
+
+	.tradingview-widget-copyright a {
+		text-decoration: none !important;
+		color: #B2B5BE !important;
+	}
+
+	.tradingview-widget-copyright a:visited {
+		color: #B2B5BE !important;
+	}
+
+	.tradingview-widget-copyright a:hover .blue-text {
+		color: #1E53E5 !important;
+	}
+
+	.tradingview-widget-copyright a:active .blue-text {
+		color: #1848CC !important;
+	}
+
+	.tradingview-widget-copyright a:visited .blue-text {
+		color: #2962FF !important;
+	}
+	</style><iframe scrolling="no" allowtransparency="true" frameborder="0" src="./MACRO PULSE — Egypt &amp; Global Markets Monitor_files/saved_resource(2).html" title="mini symbol-overview TradingView widget" lang="en" style="user-select: none; box-sizing: border-box; display: block; height: 100%; width: 100%;"></iframe></div></div></div>
+  <div class="card"><h2>Gold — Live Chart</h2><div class="tv" id="tv_gold"><div style="width: 100%; height: 220px;"><style>
+	.tradingview-widget-copyright {
+		font-size: 13px !important;
+		line-height: 32px !important;
+		text-align: center !important;
+		vertical-align: middle !important;
+		/* @mixin sf-pro-display-font; */
+		font-family: -apple-system, BlinkMacSystemFont, 'Trebuchet MS', Roboto, Ubuntu, sans-serif !important;
+		color: #B2B5BE !important;
+	}
+
+	.tradingview-widget-copyright .blue-text {
+		color: #2962FF !important;
+	}
+
+	.tradingview-widget-copyright a {
+		text-decoration: none !important;
+		color: #B2B5BE !important;
+	}
+
+	.tradingview-widget-copyright a:visited {
+		color: #B2B5BE !important;
+	}
+
+	.tradingview-widget-copyright a:hover .blue-text {
+		color: #1E53E5 !important;
+	}
+
+	.tradingview-widget-copyright a:active .blue-text {
+		color: #1848CC !important;
+	}
+
+	.tradingview-widget-copyright a:visited .blue-text {
+		color: #2962FF !important;
+	}
+	</style><iframe scrolling="no" allowtransparency="true" frameborder="0" src="./MACRO PULSE — Egypt &amp; Global Markets Monitor_files/saved_resource(3).html" title="mini symbol-overview TradingView widget" lang="en" style="user-select: none; box-sizing: border-box; display: block; height: 100%; width: 100%;"></iframe></div></div></div>
+</div>
+
+<div class="grid">
+  <div class="card"><h2>Egypt Economy — Latest Headlines</h2><ul class="news" id="newsEco"><li class="err">Feed blocked by browser — <a href="https://news.google.com/search?q=Egypt%20economy%20EGP%20central%20bank" target="_blank">open headlines in Google News →</a></li></ul></div>
+  <div class="card"><h2>Tourism &amp; Hurghada / Red Sea — Latest Headlines</h2><ul class="news" id="newsTour"><li class="err">Feed blocked by browser — <a href="https://news.google.com/search?q=Hurghada%20OR%20%22Red%20Sea%22%20Egypt%20tourism" target="_blank">open headlines in Google News →</a></li></ul></div>
+</div>
+
+<footer>
+Sources: FX — <a href="https://www.exchangerate-api.com/">ExchangeRate-API</a> (market rates; official CBE rates: <a href="https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates">cbe.org.eg</a>) · Historical FX — fawazahmed0 currency-api · Gold — gold-api.com · Charts — TradingView (EGX30, Brent, Gold, USD/EGP) · Headlines — Google News RSS.
+<br>This page fetches fresh data every time it is opened (or press Refresh). Nothing is uploaded; all requests go directly from your browser to public sources.
+<br><b>Disclaimer:</b> Market rates may differ slightly from CBE official fixings. Advisory box is rule-based on the 30-day EGP trend; apply treasury judgment before acting. © Macro Pulse.
+</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const f2=n=>n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const f4=n=>n.toLocaleString('en-US',{minimumFractionDigits:4,maximumFractionDigits:4});
+const dstr=d=>d.toISOString().slice(0,10);
+const ago=n=>{const d=new Date();d.setDate(d.getDate()-n);return d;};
+
+function delta(el,cur,old,inv){
+  if(!old){el.textContent='—';return 0;}
+  const ch=(cur-old)/old*100;
+  const worse = inv ? ch>0 : ch<0;   /* for EGP-per-USD: rising = EGP weaker */
+  el.innerHTML = `30d: <span class="${Math.abs(ch)<0.15?'fl':(worse?'up':'dn')}">${ch>=0?'+':''}${ch.toFixed(2)}%</span> (was ${f2(old)})`;
+  return ch;
+}
+
+async function jget(u){const r=await fetch(u);if(!r.ok)throw 0;return r.json();}
+
+async function fx(){
+  try{
+    const now = await jget('https://open.er-api.com/v6/latest/USD');
+    const egp=now.rates.EGP, eur=now.rates.EUR;
+    $('stamp').textContent = new Date(now.time_last_update_unix*1000).toLocaleString();
+    $('usdegp').textContent=f2(egp);
+    $('euregp').textContent=f2(egp/eur);
+    $('eurusd').textContent=f4(1/eur);
+    let old=null;
+    for(const back of [30,31,32,33]){
+      try{ old=(await jget('https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@'+dstr(ago(back))+'/v1/currencies/usd.min.json')).usd; break;}catch(e){}
+    }
+    const ch = delta($('usdegp_d'), egp, old?old.egp:null, true);
+    if(old){ delta($('euregp_d'), egp/eur, old.egp/old.eur, true); delta($('eurusd_d'), 1/eur, 1/old.eur, false); }
+    advise(ch, egp, old?old.egp:null);
+  }catch(e){ $('usdegp_d').textContent='source unavailable'; $('advice').textContent='Live FX source unavailable — check connection.'; }
+}
+
+function advise(ch30, cur, old){
+  const dep = ch30 > 0.15, app = ch30 < -0.15;
+  let head = dep ? `EGP has <b>depreciated ${ch30.toFixed(2)}%</b> over the last 30 days (${f2(old)} → ${f2(cur)} per USD). Defensive posture advised:`
+           : app ? `EGP has <b>appreciated ${Math.abs(ch30).toFixed(2)}%</b> over 30 days (${f2(old)} → ${f2(cur)}). Opportunistic posture possible, maintain discipline:`
+           : `EGP broadly <b>stable</b> over 30 days${old?` (${f2(old)} → ${f2(cur)})`:''}. Standard policy applies:`;
+  try{
+    $('briefLine').innerHTML = 'Auto-brief: USD/EGP at <b>'+f2(cur)+'</b> ('+(ch30>=0?'+':'')+ch30.toFixed(2)+'% / 30d), gold '+($('gold').textContent!=='…'?('$'+$('gold').textContent):'live below')+', next rate event <b>'+(typeof MEETINGS!=='undefined'?(()=>{const t=new Date();t.setHours(0,0,0,0);const n=MEETINGS.map(m=>({...m,dt:new Date(m.d)})).filter(m=>m.dt>=t).sort((a,b)=>a.dt-b.dt)[0];return n?n.b+' on '+n.dt.toDateString():'—';})():'—')+'</b>. Regional risk headlines below feed the geopolitical section of the weekly report.';
+  }catch(e){}
+  $('advice').innerHTML = head + `<ul>
+    <li><b>REVENUE RETENTION:</b> Hold USD and EUR revenues where possible. Avoid conversion into EGP unless strictly required for immediate operational needs.</li>
+    <li><b>EGP DISBURSEMENT:</b> Prioritize urgent EGP commitments only — payroll, critical supplier payments (credit terms exhausted), statutory dues.</li>
+    <li><b>CAPEX DEFERRAL:</b> Defer non-urgent capital expenditure and discretionary spending.</li>
+    <li><b>HARD CURRENCY CAPEX:</b> Time USD/EUR purchases in coordination with market developments${dep?' — avoid buying at peak volatility':''}.</li>
+  </ul>`;
+}
+
+async function gold(){
+  try{
+    const g=await jget('https://api.gold-api.com/price/XAU');
+    $('gold').textContent=f2(g.price); $('goldRow').textContent='$'+f2(g.price)+' (live)';
+    let old=null;
+    for(const back of [30,31,32,33]){
+      try{ const o=(await jget('https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@'+dstr(ago(back))+'/v1/currencies/usd.min.json')).usd; old=1/o.xau; break;}catch(e){}
+    }
+    if(old){const ch=(g.price-old)/old*100; $('gold_d').innerHTML=`30d: <span class="${ch>=0?'dn':'up'}">${ch>=0?'+':''}${ch.toFixed(2)}%</span> (was ${f2(old)})`;}
+  }catch(e){ $('gold').textContent='n/a'; $('gold_d').textContent='source unavailable'; }
+}
+
+function tv(el,sym){
+  const s=document.createElement('script');
+  s.src='https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js';
+  s.async=true;
+  s.innerHTML=JSON.stringify({symbol:sym,width:'100%',height:220,locale:'en',dateRange:'3M',colorTheme:'dark',isTransparent:true,autosize:false});
+  $(el).appendChild(s);
+}
+tv('tv_egp','FX_IDC:USDEGP'); tv('tv_egx','EGX:EGX30'); tv('tv_oil','TVC:UKOIL'); tv('tv_gold','TVC:GOLD');
+
+async function news(q, el){
+  const rss='https://news.google.com/rss/search?q='+encodeURIComponent(q)+'&hl=en-US&gl=US&ceid=US:en';
+  const proxies=[
+    u=>'https://api.codetabs.com/v1/proxy?quest='+encodeURIComponent(u),
+    u=>'https://api.allorigins.win/raw?url='+encodeURIComponent(u),
+    u=>'https://corsproxy.io/?url='+encodeURIComponent(u)
+  ];
+  if(CONFIG.rss2jsonKey){
+    try{
+      const r=await fetch('https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent(rss)+'&api_key='+CONFIG.rss2jsonKey);
+      const j=await r.json();
+      if(j.items&&j.items.length){
+        $(el).innerHTML=j.items.slice(0,7).map(i=>`<li><a href="${i.link}" target="_blank">${i.title}</a><br><span class="src">${new Date(i.pubDate).toLocaleDateString()}</span></li>`).join('');
+        return;
+      }
+    }catch(e){}
+  }
+  for(const p of proxies){
+    try{
+      const r=await fetch(p(rss)); if(!r.ok) throw 0;
+      const xml=new DOMParser().parseFromString(await r.text(),'text/xml');
+      const items=[...xml.querySelectorAll('item')].slice(0,7);
+      if(!items.length) throw 0;
+      $(el).innerHTML=items.map(i=>{
+        const t=i.querySelector('title')?.textContent||'', l=i.querySelector('link')?.textContent||'#';
+        const d=i.querySelector('pubDate')?.textContent||'';
+        return `<li><a href="${l}" target="_blank">${t}</a><br><span class="src">${d?new Date(d).toLocaleDateString():''}</span></li>`;
+      }).join('');
+      return;
+    }catch(e){}
+  }
+  $(el).innerHTML=`<li class="err">Feed blocked by browser — <a href="https://news.google.com/search?q=${encodeURIComponent(q)}" target="_blank">open headlines in Google News →</a></li>`;
+}
+
+
+const MEETINGS = [
+  {b:'CBE',  d:'2026-08-20', t:'MPC — rate decision', c:'#39c6a5'},
+  {b:'ECB',  d:'2026-09-10', t:'Governing Council — rate decision', c:'#3b78d8'},
+  {b:'Fed',  d:'2026-09-16', t:'FOMC (Sep 15\u201316) + SEP dot plot', c:'#e8b339'},
+  {b:'CBE',  d:'2026-10-01', t:'MPC (TBC \u2014 confirm on cbe.org.eg)', c:'#39c6a5', tbc:true},
+  {b:'Fed',  d:'2026-10-28', t:'FOMC (Oct 27\u201328)', c:'#e8b339'},
+  {b:'ECB',  d:'2026-10-29', t:'Governing Council — rate decision', c:'#3b78d8'},
+  {b:'CBE',  d:'2026-11-26', t:'MPC (TBC \u2014 confirm on cbe.org.eg)', c:'#39c6a5', tbc:true},
+  {b:'Fed',  d:'2026-12-09', t:'FOMC (Dec 8\u20139) + SEP dot plot', c:'#e8b339'},
+  {b:'ECB',  d:'2026-12-17', t:'Governing Council — rate decision', c:'#3b78d8'},
+];
+function calendar(){
+  const today = new Date(); today.setHours(0,0,0,0);
+  const up = MEETINGS.map(m=>({...m, dt:new Date(m.d+'T00:00:00')}))
+                     .filter(m=>m.dt>=today).sort((a,b)=>a.dt-b.dt);
+  if(!up.length){ $('tCal').innerHTML='<div class="err">No scheduled meetings remaining — update MEETINGS list for next year.</div>'; return; }
+  const nx = up[0], days = Math.round((nx.dt-today)/86400000);
+  $('calNext').innerHTML = `Next: <b style="color:${nx.c}">${nx.b}</b> — ${nx.t} on <b>${nx.dt.toDateString()}</b> · <span class="${days<=7?'up':'fl'}" style="font-weight:700">${days===0?'TODAY':'in '+days+' day'+(days===1?'':'s')}</span>`;
+  let h='<table><tr><th>Date</th><th style="text-align:left">Bank</th><th style="text-align:left">Event</th><th>Countdown</th></tr>';
+  up.forEach(m=>{
+    const dd=Math.round((m.dt-today)/86400000);
+    h+=`<tr${m===nx?' style="background:rgba(57,198,165,.07)"':''}><td style="text-align:left">${m.dt.toDateString()}</td><td style="text-align:left"><b style="color:${m.c}">${m.b}</b></td><td style="text-align:left">${m.t}${m.tbc?' <span class="flag cons">TBC</span>':''}</td><td>${dd===0?'<span class="flag due">TODAY</span>':dd+'d'}</td></tr>`;
+  });
+  $('tCal').innerHTML=h+'</table>';
+}
+calendar();
+
+
+const CONFIG = { rss2jsonKey: '' };  /* optional: paste a free key from rss2json.com to make headlines fully reliable */
+async function viaProxy(u){
+  const ps=[p=>'https://api.codetabs.com/v1/proxy?quest='+encodeURIComponent(p),
+            p=>'https://api.allorigins.win/raw?url='+encodeURIComponent(p),
+            p=>'https://corsproxy.io/?url='+encodeURIComponent(p)];
+  for(const p of ps){ try{ const r=await fetch(p(u)); if(r.ok) return await r.text(); }catch(e){} }
+  throw 0;
+}
+async function sofrLive(){
+  const u='https://markets.newyorkfed.org/api/rates/secured/sofr/last/1.json';
+  try{
+    let t; try{ t=await (await fetch(u)).text(); }catch(e){ t=await viaProxy(u); }
+    const j=JSON.parse(t).refRates[0];
+    $('sofr').textContent=j.percentRate.toFixed(2)+'%';
+    $('sofr_d').textContent='as of '+j.effectiveDate+' (live)';
+  }catch(e){}
+}
+async function brentLive(){
+  try{
+    const csv=await viaProxy('https://stooq.com/q/l/?s=cb.f&f=sd2t2ohlcv&h&e=csv');
+    const c=parseFloat(csv.split('\n')[1].split(',')[6]);
+    if(c>0) $('brent').textContent='$'+c.toFixed(2);
+  }catch(e){}
+}
+sofrLive(); brentLive();
+
+fx(); gold();
+news('Egypt economy EGP central bank','newsEco');
+news('Middle East economy geopolitics Gulf OR Suez OR "Red Sea"','newsME');
+news('Hurghada OR "Red Sea" Egypt tourism','newsTour');
+</script>
+
+
+</body></html>
